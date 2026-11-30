@@ -17,7 +17,7 @@ dependencies = [
     # 云端模型客户端
     "requests>=2.33.0",
     # Production gateway streams requests/responses to isolated tenant workers.
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     # 文本型 PDF 解析（无 OCR；parser 优先 pdfplumber，回退 pypdf）
     "pdfplumber>=0.11,<1",
     "pypdf>=6,<7",
@@ -29,9 +29,9 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "pytest==9.1.1",
-    "httpx==0.28.1",  # TestClient 依赖
-    "ruff==0.16.10",
+    "pytest==9.2.0",
+    "httpx==0.29.0",  # TestClient 依赖
+    "ruff==0.17.6",
     "pyright>=1.1.390",
     "pre-commit>=4.0",
     "pip-audit>=2.7",      # 依赖漏洞审计（CI 每次跑）
